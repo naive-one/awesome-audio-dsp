@@ -191,6 +191,7 @@ A list of open source audio software that you can inspect and learn from, along 
 - [MasVisGtk](https://github.com/itprojects/MasVisGtk) - An audio loudness analysis tool that can be used to detect mastering defects.
 - [melonix](https://github.com/mika314/melonix) - A pitch correction application written using ImGui and OpenGL 3. Currently a work in progress at the time of this writing.
 - [Sæmpl](https://github.com/jonasblome/Saempl) - A sample manager that can automatically sort samples by properties like loudness, pitch, and tempo.
+- [speaker-diarization-preflight](https://github.com/naive-one/speaker-diarization-preflight) - Zero-dependency Go CLI, library, and MCP server for speech-separation preflight: PCM WAV inspection, Hann overlap-add chunking with 50% COLA reconstruction, and RTTM overlap-region detection.
 - [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) - A state-of-the-art program that uses machine learning to separate vocals from a mix.
 
 # More Lists
